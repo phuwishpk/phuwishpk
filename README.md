@@ -1,16 +1,37 @@
-## Hi there 👋
+![Phuwish: an open book turning into circuits](assets/banner.webp)
 
-<!--
-**phuwishpk/phuwishpk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## I love cat
 
-Here are some ideas to get you started:
+**Focus** · AI for Education · Learning Technology · IoT
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tool
+
+**Web**  
+![HTML, CSS, JavaScript, TypeScript, React](assets/web.webp)
+
+**Backend**  
+![FastAPI, Flask, Node.js](assets/backend.webp)
+
+**Database**  
+![SQLite, MariaDB, SurrealDB](assets/database.webp)
+
+**Developer Tools**  
+![Git, GitHub Actions, Docker, Vite](assets/developer-tools.webp)
+
+**Embedded**  
+![ESP32](assets/embedded.webp)
+
+**Live Production**  
+![OBS Studio, vMix](assets/live-production.webp)
+
+**Creative**  
+![Premiere Pro, Photoshop, After Effects, CapCut](assets/creative.webp)
+
+<p align="center">
+  <a href="https://tenor.com/view/cat-keyboard-work-typing-intense-gif-11483369"><img width="150" alt="Black cat typing on a laptop" src="https://media1.tenor.com/m/SBAt0s2C6mwAAAAd/cat-keyboard.gif"></a><br>
+  <strong>Me fixing one tiny bug.</strong>
+</p>
+
+## GitHub Activity
+
+[View my live contribution graph](https://github.com/phuwishpk#contribution-graph)
